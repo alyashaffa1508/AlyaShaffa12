@@ -1,0 +1,96 @@
+ 
+        /* CSS Khusus untuk Tampilan Pastel */
+        
+        /* [1] Pengaturan Dasar Body */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F0FDF4; /* Mint Cream: Latar belakang aplikasi */
+            color: #1F2937; /* Warna teks gelap untuk kontras */
+        }
+        
+        /* [2] Pengaturan Card Kalkulator Utama */
+        .calculator-card {
+            background-color: #FCE7F3; /* Light Lilac: Pink Pastel Primer */
+            border-radius: 25px; 
+            box-shadow: 0 10px 25px rgba(248, 2, 109, 0.2); /* Bayangan yang lebih lembut */
+            border: 2px solid #D9F99D; /* Border Hijau Pastel */
+            padding: 20px; /* Padding card disesuaikan */
+        }
+        
+        /* [3] Pengaturan Display/Layar Kalkulator */
+        .display-container {
+            background-color: #FFF; /* Warna putih bersih untuk display */
+            border-radius: 15px;
+            border: 2px solid #A7F3D0; /* Border Hijau Pastel lembut */
+        }
+        #display {
+            font-size: 2.5rem; /* Ukuran font lebih besar */
+            font-weight: 900;
+            color: #C026D3; /* Ungu Pastel/Magenta untuk hasil */
+            height: 70px; /* Tinggi display disesuaikan */
+        }
+
+        /* [4] Gaya Tombol Umum */
+        .btn-calc {
+            width: 100%;
+            height: 60px; /* Ukuran tombol disesuaikan agar lebih mudah disentuh */
+            font-size: 1.2rem;
+            border-radius: 15px; 
+            transition: all 0.2s ease-in-out;
+            border: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+            color: #C026D3; /* Warna teks umum (ungu pastel) */
+            font-weight: 700;
+        }
+
+        /* [5] Gaya Tombol Berdasarkan Fungsi (warna muda) */
+        .btn-num {
+            background-color: #D1FAE5; /* Pale Mint Green: Hijau Pastel untuk angka */
+            color: #065F46; /* Hijau Tua untuk teks angka */
+        }
+        .btn-num:hover {
+            background-color: #A7F3D0; 
+            transform: translateY(-2px); 
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+        .btn-op {
+            background-color: #FBCFE8; /* Soft Pink: Pink Pastel untuk operator */
+            color: #E11D74; /* Pink Gelap untuk operator */
+        }
+        .btn-op:hover {
+            background-color: #FDBA74; /* Soft Peach */
+            transform: scale(1.05); 
+        }
+        .btn-clear {
+            background-color: #FCA5A5; /* Soft Rose: Merah Pastel untuk Clear */
+            color: #991B1B;
+        }
+        .btn-clear:hover {
+            background-color: #F87171;
+        }
+        .btn-equal {
+            background-color: #34D399; /* Medium Emerald Green: Hijau Cerah untuk Equal */
+            color: #fff;
+            font-weight: 900;
+        }
+        .btn-equal:hover {
+            background-color: #10B981;
+        }
+        .btn-utility {
+            background-color: #E5E7EB; /* Light Gray/Cream: Netral Pastel */
+            color: #4B5563;
+        }
+        
+        /* [6] Untuk identitas saya (Nama & NIM) */
+        .signature-group {
+            text-align: right;
+            line-height: 1.2; 
+            margin-bottom: 10px; 
+            padding-right: 5px;
+        }
+        .signature-line {
+            font-size: 0.9rem; 
+            font-weight: 700; 
+            color: #6B21A8; /* Ungu gelap */
+            text-shadow: 1px 1px 0 #FBCFE8; 
+        }

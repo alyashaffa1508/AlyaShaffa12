@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Keren</title>
+    <!-- Memuat Tailwind CSS dan Font Inter untuk styling dan tipografi modern -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="Style.css" rel="stylesheet">    
+    
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+
+    <!-- Card Kalkulator Utama: Menggunakan kelas custom .calculator-card untuk tema pastel -->
+    <div class="calculator-card w-full max-w-sm space-y-4">
+
+        <!-- Penempatan identitas -->
+        <div class="signature-group">
+            <div class="signature-line">ALYA SHAFA</div>
+            <div class="signature-line">1710624024</div>
+        </div>
+        
+        <!-- Bagian Status/Indikator Kalkulator (Placeholder Image) -->
+        <div>
+            <img id="statusImage" 
+                 src="https://placehold.co/400x100/FCE7F3/C026D3?text=Kalkulator+Siap" 
+                 alt="Status Kalkulator"
+                 class="w-full rounded-xl transition-all duration-300 ease-in-out shadow-lg opacity-80 border-2 border-pink-300">
+        </div>
+
+        <!-- Area Input dan Display Hasil -->
+        <div class="display-container p-4 shadow-inner">
+            <input type="text" id="display" 
+                   class="w-full bg-transparent text-right border-0 outline-none p-2" 
+                   readonly 
+                   placeholder="0">
+        </div>
+
+        <!-- Grid Tombol Kalkulator (4 Kolom) -->
+        <div class="grid grid-cols-4 gap-3">
+            <!-- Tombol Utility dan Operator Dasar (C, DEL, %, /) -->
+            <button data-value="C" class="btn-calc btn-clear">C</button>
+            <button data-value="DEL" class="btn-calc btn-utility">DEL</button>
+            <button data-value="%" class="btn-calc btn-op">%</button>
+            <button data-value="/" class="btn-calc btn-op">/</button>
+
+            <!-- Tombol Angka Baris 7, 8, 9, dan Operator Kali (*) -->
+            <button data-value="7" class="btn-calc btn-num">7</button>
+            <button data-value="8" class="btn-calc btn-num">8</button>
+            <button data-value="9" class="btn-calc btn-num">9</button>
+            <button data-value="*" class="btn-calc btn-op">*</button>
+
+            <!-- Tombol Angka Baris 4, 5, 6, dan Operator Kurang (-) -->
+            <button data-value="4" class="btn-calc btn-num">4</button>
+            <button data-value="5" class="btn-calc btn-num">5</button>
+            <button data-value="6" class="btn-calc btn-num">6</button>
+            <button data-value="-" class="btn-calc btn-op">-</button>
+
+            <!-- Tombol Angka Baris 1, 2, 3, dan Operator Tambah (+) -->
+            <button data-value="1" class="btn-calc btn-num">1</button>
+            <button data-value="2" class="btn-calc btn-num">2</button>
+            <button data-value="3" class="btn-calc btn-num">3</button>
+            <button data-value="+" class="btn-calc btn-op">+</button>
+
+            <!-- Tombol Nol (0), Desimal (.), dan Equal (=) -->
+            <button data-value="0" class="btn-calc btn-num col-span-2">0</button>
+            <button data-value="." class="btn-calc btn-num">.</button>
+            <button data-value="=" class="btn-calc btn-equal">=</button>
+        </div>
+
+    </div>
+    <script src="Script.js"></script>
+    
+</body>
